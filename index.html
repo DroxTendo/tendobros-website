@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tendo Bros | Learn. Build. Play.</title>
+
+    <style>
+        :root {
+            --black: #111827;
+            --dark-gray: #1f2937;
+            --gray: #6b7280;
+            --light-gray: #e5e7eb;
+            --white: #ffffff;
+            --blue: #2563eb;
+            --blue-dark: #1d4ed8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--black);
+            background: var(--white);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--black);
+            color: var(--white);
+            padding: 24px 8%;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 0.04em;
+        }
+
+        .tagline {
+            color: var(--light-gray);
+            font-size: 0.95rem;
+        }
+
+        main {
+            min-height: calc(100vh - 160px);
+        }
+
+        .hero {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 110px 8% 80px;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: 0.8rem;
+        }
+
+        h1 {
+            margin: 12px 0 20px;
+            max-width: 750px;
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            line-height: 1;
+        }
+
+        .intro {
+            max-width: 720px;
+            margin-bottom: 36px;
+            color: var(--dark-gray);
+            font-size: 1.2rem;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 22px;
+            border-radius: 8px;
+            background: var(--blue);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: var(--blue-dark);
+        }
+
+        .cards {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 8% 100px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            padding: 28px;
+            border: 1px solid var(--light-gray);
+            border-radius: 12px;
+            background: #f9fafb;
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .card p {
+            margin-bottom: 0;
+            color: var(--gray);
+        }
+
+        footer {
+            border-top: 1px solid var(--light-gray);
+            padding: 24px 8%;
+            color: var(--gray);
+            text-align: center;
+        }
+
+        @media (max-width: 750px) {
+            .tagline {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 75px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="brand">TENDO BROS</div>
+            <div class="tagline">Learn. Build. Play.</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="eyebrow">Welcome to Tendo Bros</div>
+
+            <h1>Learn. Build. Play.</h1>
+
+            <p class="intro">
+                Tendo Bros is a personal space where we learn about technology,
+                sports, and various fun activities.
+            </p>
+
+            <a class="button" href="#explore">Explore with us</a>
+        </section>
+
+        <section class="cards" id="explore">
+            <article class="card">
+                <h2>Technology</h2>
+                <p>
+                    Exploring software development, data engineering, cloud
+                    platforms, artificial intelligence, and new ideas.
+                </p>
+            </article>
+
+            <article class="card">
+                <h2>Sports</h2>
+                <p>
+                    Projects and experiments inspired by baseball, statistics,
+                    competition, and the games we enjoy.
+                </p>
+            </article>
+
+            <article class="card">
+                <h2>Fun</h2>
+                <p>
+                    Creative projects, family activities, games, and anything
+                    else we think would be interesting to build.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Tendo Bros
+    </footer>
+</body>
+</html>
